@@ -226,7 +226,7 @@ Frequently asked questions and answers, troubleshooting help can be found in the
 
 | Official Wallet |
 
-[<img src="images/WALLET.png">]()
+[<img src="images/WALLET2.png">]()
 
 <h2 align="center">Development</h2><br>
 

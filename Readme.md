@@ -222,7 +222,7 @@ Frequently asked questions and answers, troubleshooting help can be found in the
 
 [<img src="images/AVRMINER.png">]()   
 
-[<img src="images/GPUMINER2.png">]()
+[<img src="images/GPUMINER.png">]()
 
 | Official Wallet |
 
